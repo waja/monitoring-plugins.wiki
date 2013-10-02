@@ -3,3 +3,19 @@
   git branch <name>  
   git checkout <name>
 ```
+* Edit your stuff
+* Commit your changes
+```
+  git commit <files>
+```
+* Push changes and delete local branch
+```
+  git checkout master
+  git push <origin> <branch>
+  git branch -d <branch>
+```
+* Fetch changes from upstream and push to private repository
+```
+  git pull --ff-only upstream master
+  git push <origin>
+```
