@@ -19,3 +19,11 @@
   git pull --ff-only upstream master
   git push <origin>
 ```
+* Search for earliest tag containing a commit
+```
+  git describe --contains <blob>
+```
+* Search for strings
+```
+  git log -S<string> <files>
+```
