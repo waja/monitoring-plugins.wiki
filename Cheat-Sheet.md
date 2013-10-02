@@ -12,7 +12,7 @@
 ```
   git checkout master
   git push <origin> <branch>
-  git branch -d <branch>
+  git branch -D <branch>
 ```
 * Fetch changes from upstream and push to private repository
 ```
