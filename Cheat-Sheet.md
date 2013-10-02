@@ -1,4 +1,4 @@
 * Create branch
 ^
-    git branch <name>
-    git checkout <name>
+    `git branch <name>
+    git checkout <name>`
