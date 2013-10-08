@@ -27,3 +27,5 @@
 ```
   git log -S<string> <files>
 ```
+* multiple remotes  
+http://deanclatworthy.com/2013/01/how-to-avoid-relying-on-github-mirror-your-repository/
