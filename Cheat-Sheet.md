@@ -19,6 +19,10 @@
   git pull --ff-only upstream master
   git push <origin>
 ```
+* Reset working copy to remote branch (here origin/master)
+```
+  git reset --hard origin/master
+```
 * Search for earliest tag containing a commit
 ```
   git describe --contains <blob>
