@@ -14,6 +14,14 @@
   git push <origin> <branch>
   git branch -D <branch>
 ```
+* Add remote tracking branch
+```
+  git checkout -t <origin>/<remote branch>
+```
+* Delete your remote tracking branch
+```
+  git branch -d -r <origin>/<remote branch>
+```
 * Fetch changes from upstream and push to private repository
 ```
   git pull --ff-only upstream master
