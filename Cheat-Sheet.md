@@ -48,6 +48,11 @@
  ```git
   git log -S<string> <files>  
  ```
+* Cloning specific branch into dir
+
+ ```
+  git clone user@git-server:project_name.git -b branch_name /some/folder
+ ```
 * Handling patches / merge from other remote (git-apply function)
 
  ```git
