@@ -48,5 +48,13 @@
  ```git
   git log -S<string> <files>  
  ```
+* Handling patches / merge from other remote
+
+ ```git
+  git cherry-pick <blob>
+  cat foo.patch | git am
+ ```
+ [Git cherry-pick from another repository](https://coderwall.com/p/sgpksw)  
+ [Patch-Workflows: git format-patch, git apply-patch, git am](http://www.ralfebert.de/git/patches/)  
 * multiple remotes   
 http://deanclatworthy.com/2013/01/how-to-avoid-relying-on-github-mirror-your-repository/
