@@ -48,7 +48,7 @@
  ```git
   git log -S<string> <files>  
  ```
-* Handling patches / merge from other remote
+* Handling patches / merge from other remote (git-apply function)
 
  ```git
   git cherry-pick <blob>
