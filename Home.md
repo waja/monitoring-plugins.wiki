@@ -1,4 +1,4 @@
-Welcome to the nagios-plugins wiki!
+Welcome to the workspace!
 
 Downstream patches:  
 FreeBSD: https://github.com/freebsd/freebsd-ports/tree/master/net-mgmt/nagios-plugins/files  
