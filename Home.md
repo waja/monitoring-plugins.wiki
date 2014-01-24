@@ -1,5 +1,11 @@
 Welcome to the workspace!
 
+Compiling the source for fun and profit (here starting a test afterwards):  
+ ```bash
+sudo apt-get build-dep nagios-plugins && sudo aptitude install automake autoconf && \  
+  tools/setup && ./configure && make && cd plugins-scripts && perl t/check_file_age.t
+ ```
+
 Downstream patches:  
 FreeBSD: https://github.com/freebsd/freebsd-ports/tree/master/net-mgmt/nagios-plugins/files  
 OpenBSD: http://www.openbsd.org/cgi-bin/cvsweb/ports/net/nagios/plugins/patches/ (https://github.com/toddfries/OpenBSD-ports-patches/tree/master/net/nagios/plugins/patches)  
