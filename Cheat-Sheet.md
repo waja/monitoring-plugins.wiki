@@ -57,6 +57,7 @@
 
  ```git
   git cherry-pick <blob>
+  git format-patch -o /tmp/ -1
   cat foo.patch | git am
  ```
  [Git cherry-pick from another repository](https://coderwall.com/p/sgpksw)  
