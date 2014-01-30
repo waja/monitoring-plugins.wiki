@@ -61,6 +61,11 @@
   cat foo.patch | git am
  ```
  [Git cherry-pick from another repository](https://coderwall.com/p/sgpksw)  
- [Patch-Workflows: git format-patch, git apply-patch, git am](http://www.ralfebert.de/git/patches/)  
+ [Patch-Workflows: git format-patch, git apply-patch, git am](http://www.ralfebert.de/git/patches/)
+* Reword/edit commits
+
+ ```git
+ git rebase -i ${commit}~1
+ ```
 * multiple remotes   
 http://deanclatworthy.com/2013/01/how-to-avoid-relying-on-github-mirror-your-repository/
