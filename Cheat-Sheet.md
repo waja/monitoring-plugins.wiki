@@ -27,6 +27,11 @@
  ```git
   git branch -d -r <origin>/<remote branch>  
  ```
+* Purge non existing upstream branches
+
+ ```git
+  git fetch -p <origin>
+ ```
 * Fetch changes from upstream and push to private repository  
 
  ```git
