@@ -61,7 +61,7 @@
 * Handling patches / merge from other remote (git-apply function)
 
  ```git
-  git cherry-pick <blob>
+  git cherry-pick -x <blob>
   git format-patch -o /tmp/ -1
   cat foo.patch | git am
  ```
