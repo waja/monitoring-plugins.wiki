@@ -27,6 +27,10 @@
  ```git
   git branch -d -r <origin>/<remote branch>  
  ```
+* Get rid of remote merged branches
+ ```git
+git branch --merged | awk '{print $1}' | xargs git branch -d
+ ```
 * Purge non existing upstream branches
 
  ```git
