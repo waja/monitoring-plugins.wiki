@@ -63,7 +63,7 @@
  ```
   git clone user@git-server:project_name.git -b branch_name /some/folder
  ```
-* Merge PR (and adjusting it)
+* [Merge PR](https://gist.github.com/piscisaureus/3342247) (and adjusting it)
 ```git
 git merge --no-ff pr/1234
 vi foo.bar
